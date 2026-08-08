@@ -1,0 +1,1 @@
+import{_ as t,o as l,c as g,a0 as e}from"./chunks/framework.DQOulFGV.js";const d=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"tax‑policy.md","filePath":"tax‑policy.md"}'),a={name:"tax‑policy.md"};function o(_,p,r,c,s,n){return l(),g("div",null,[...p[0]||(p[0]=[e("",238)])])}const m=t(a,[["render",o]]);export{d as __pageData,m as default};

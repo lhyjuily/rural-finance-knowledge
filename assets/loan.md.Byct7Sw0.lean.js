@@ -1,0 +1,1 @@
+import{_ as t,o as l,c as g,a0 as e}from"./chunks/framework.DQOulFGV.js";const i=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"loan.md","filePath":"loan.md"}'),a={name:"loan.md"};function o(_,p,n,r,s,c){return l(),g("div",null,[...p[0]||(p[0]=[e("",56)])])}const m=t(a,[["render",o]]);export{i as __pageData,m as default};

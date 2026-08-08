@@ -1,0 +1,1 @@
+import{_ as t,o as a,c as l,a0 as e}from"./chunks/framework.DQOulFGV.js";const c=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"anti‑fraud.md","filePath":"anti‑fraud.md"}'),r={name:"anti‑fraud.md"};function _(g,p,n,o,s,d){return a(),l("div",null,[...p[0]||(p[0]=[e("",39)])])}const f=t(r,[["render",_]]);export{c as __pageData,f as default};
